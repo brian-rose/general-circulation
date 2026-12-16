@@ -14,7 +14,7 @@ In height coordinates (e.g. $x,y,z$) we can define the volumetric flux of scalar
 
 In general for any scalar $A$, show that the above conservation equation can be written in terms of this volumetric flux as
 
-$$ \frac{\partial A}{\partial t} + \nabla \cdot \left( \rho A \vec{v} \right) = \rho S_A $$
+$$ \frac{\partial (\rho A)}{\partial t} + \nabla \cdot \left( \rho A \vec{v} \right) = \rho S_A $$
 
 #### Hints
 
