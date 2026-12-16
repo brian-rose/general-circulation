@@ -37,7 +37,7 @@ which are true for any scalars $A, B$ and vector field $\vec{v}$
 In pressure coordinates we have $\vec{v} = (u,v,\omega)$ and the conservation of mass takes on a simpler form:
 $$ \nabla \cdot \vec{v} = 0 $$
 
-In this coordinate system, so that the conservation equation for $A$ can be simply written as
+In this coordinate system, show that the conservation equation for $A$ can be simply written as
 
 $$ \frac{\partial A}{\partial t} + \nabla \cdot \left( \vec{v} A \right) = S_A $$
 where $\vec{v} A$ is the flux of $A$ per unit mass.
